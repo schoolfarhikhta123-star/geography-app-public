@@ -1,7 +1,7 @@
-# جغرافیا با استاد جلال
+# Geography learning with Teacher Jalal
 
-صفحهٔ اصلی شامل مسیر درس، آزمون‌ها و خوش‌آمدگویی تصویری استاد است. اطلس جداگانه در `v2.html` قرار دارد و فهرست کشورها/پرچم‌ها را آفلاین ارائه می‌کند.
+The main page retains the original lessons. The offline atlas is `v2.html` and includes an offline list of 100 popular country records, search, flags, capitals, regions, basic country profiles, neighbor summaries for selected countries, voice narration, and illustrative country map cards.
 
-در اطلس امکان چرخاندن کره با موس یا لمس، جست‌وجوی کشور، انتخاب کشور و دیدن همسایه‌ها، خلاصهٔ جغرافیا و پیوند نقشهٔ کشور فراهم شده است. جزئیات نقشهٔ دقیق طبیعی و سیاسی برای هر کشور باید از داده‌های نقشهٔ معتبر تامین شود؛ شکل‌های آموزشی تقریبی‌اند و نباید مرز رسمی تلقی شوند.
+The country outline cards are generated educational illustrations, not official political/natural maps. The offline set does not include verified census, religion, ethnicity, population, or economic statistics for every country. Those should only be added with cited, dated data sources. Speech uses the device's installed browser voices; voice gender and Persian voice availability depend on the device.
 
-برای روایت صوتی صفحهٔ اصلی، درس و اطلس از صدای متنی مرورگر استفاده می‌کنند؛ مرورگر پخش خودکار را مسدود می‌کند، پس کاربر باید دکمهٔ صدا را بزند. پس از یک بار بازدید آنلاین و ذخیره‌شدن فایل‌ها، صفحات اصلی برای بازدیدهای بعدی تا حد امکانات مرورگر آفلاین در دسترس‌اند. داده‌های بیرونی و پیوندهای نقشه بدون اینترنت باز نمی‌شوند.
+Open the atlas at `https://schoolfarhikhta123-star.github.io/geography-app-public/v2.html`. After opening online once, the service worker caches app files for subsequent offline visits.
