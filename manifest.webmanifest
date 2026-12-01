@@ -1,8 +1,14 @@
 {
-  "name":"جغرافیا با استاد جلال","
-  "short_name":"جغرافیا",
-  "start_url":"./",
-  "display":"standalone",
-  "background_color":"#071526",
-  "theme_color":"#071526"
+  "name": "آموزش جغرافیا با استاد جلال",
+  "short_name": "جغرافیا",
+  "description": "اپلیکیشن آموزشی جغرافیا برای موبایل و کمپیوتر",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071526",
+  "theme_color": "#071526",
+  "icons": [{"src":"assets/school-logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
